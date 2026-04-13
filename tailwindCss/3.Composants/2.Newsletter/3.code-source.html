@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Newsletter</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-50">
+    <main>
+      <section class="px-5 pt-12 pb-16 text-center bg-gray-800 lg:pt-16 lg:pb-20">
+        <h2 class="mb-3 text-3xl font-extrabold tracking-tight text-white lg:text-4xl">1 mois gratuit 🎁</h2>
+        <p class="mb-8 text-lg text-gray-300">Abonne-toi à la Newsletter et reçoit un mois d'utilisation gratuitement.
+        </p>
+        <form class="flex flex-col max-w-xl mx-auto mb-3 sm:flex-row">
+          <label for="email" class="sr-only">Adresse email :</label>
+          <input 
+          type="email"
+          id="email"
+          required 
+          class="border border-gray-300 focus:outline-gray-400 focus:outline"
+          placeholder="Votre email"
+          >
+          <button
+          class="px-6 py-3 font-medium text-white bg-indigo-500 rounded-md"
+          >S'abonner</button>
+        </form>
+        <p class="text-sm text-gray-300">
+          Pas de spam avec nous, <a href="#" class="font-medium text-white underline">notre politique de confidentialité.</a>
+        </p>
+      </section>
+    </main>
+    <input type="text" class="focus:outline-red-600">
+  </body>
+</html>
